@@ -89,6 +89,14 @@ Or register it via `<project>/.agents/plugins.json`:
 
 ### Globally (All Workspaces)
 
+Install in one command from GitHub (first MCP startup automatically runs `npm ci` / `npm install` and builds `dist/server.js` if missing, logging progress to `stderr`):
+
+```bash
+agy plugin install https://github.com/TubbyStubby/agy-cc
+```
+
+Or symlink a local checkout:
+
 ```bash
 ln -s /path/to/agy-cc ~/.gemini/config/plugins/agy-cc
 ```

@@ -348,8 +348,9 @@ export function createAgyCcMcpServer(opts: ServerOptions): McpServer {
   return server;
 }
 
-async function main(): Promise<void> {
+export async function runStdioServer(argv: string[] = process.argv.slice(2)): Promise<void> {
   const { values } = parseArgs({
+    args: argv,
     options: {
       "data-dir": { type: "string" },
     },
@@ -364,7 +365,7 @@ async function main(): Promise<void> {
 
 const isEntrypoint = process.argv[1] !== undefined && fileURLToPath(import.meta.url) === process.argv[1];
 if (isEntrypoint) {
-  main().catch((err) => {
+  runStdioServer().catch((err) => {
     process.stderr.write(`agy-cc fatal: ${err instanceof Error ? err.stack || err.message : String(err)}\n`);
     process.exit(1);
   });
