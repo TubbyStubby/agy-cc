@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.agy-cc-tmp/
+*.tgz
+*.log
+.env
+.env.*
+.DS_Store

@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "agy-cc": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/dist/server.js", "--data-dir", "${PLUGIN_DATA}"],
+      "tools": {
+        "claude_plan_or_review": {
+          "eager": true
+        },
+        "claude_code_task": {
+          "eager": true
+        }
+      }
+    }
+  }
+}

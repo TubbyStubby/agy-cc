@@ -1,0 +1,18 @@
+{
+  "name": "agy-cc",
+  "displayName": "Claude Code Bridge",
+  "version": "0.1.0",
+  "description": "Delegate planning, code review, and full coding tasks to your local Claude Code TS Agent SDK over stdio MCP, with stripped local defaults, subscription/API-key auth, network access, and on-demand Antigravity skill forwarding.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "TubbyStubby",
+    "url": "https://github.com/TubbyStubby"
+  },
+  "homepage": "https://github.com/TubbyStubby/agy-cc",
+  "repository": "https://github.com/TubbyStubby/agy-cc",
+  "suggestedPrompts": [
+    "Ask Claude to review my current git diff and flag edge cases",
+    "Have Claude design an architecture plan for this feature before we edit code",
+    "Delegate this refactor to Claude in an isolated git worktree"
+  ]
+}

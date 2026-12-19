@@ -1,0 +1,35 @@
+{
+  "name": "agy-cc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Antigravity plugin bridging the local Claude Code TypeScript Agent SDK over stdio MCP with stripped defaults, subscription/API-key auth, and on-demand Antigravity skill forwarding.",
+  "author": "TubbyStubby",
+  "homepage": "https://github.com/TubbyStubby/agy-cc#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TubbyStubby/agy-cc.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "bin": {
+    "agy-cc-mcp": "dist/server.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.check.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.353",
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.0.0"
+  }
+}
